@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg,#f6e6ff,#ffd9f0);
+}
+
+.container {
+  width: 1100px;
+  margin: 50px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Title */
+
+h1{
+  font-size: 38px;
+  color:#6a1b9a;
+  margin-bottom:30px;
+}
+
+h2{
+  font-size:28px;
+  color:#8e24aa;
+}
+
+/* Buttons */
+
+button{
+  font-size:18px;
+  padding:10px 22px;
+  margin:10px;
+  border:none;
+  border-radius:8px;
+  background:linear-gradient(45deg,#8e24aa,#ec407a);
+  color:white;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+/* Card style */
+
+.card{
+  background:#faf5ff;
+  padding:20px;
+  margin:15px auto;
+  border-radius:8px;
+  width:90%;
+  font-size:18px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Dropdown */
+
+select{
+  font-size:16px;
+  padding:8px;
+  margin:10px;
+  border-radius:6px;
+}
+
+/* Text */
+
+p{
+  font-size:18px;
+}
